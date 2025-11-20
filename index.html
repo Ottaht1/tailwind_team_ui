@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Team Members</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <input type="checkbox" id="theme-toggle" />
+
+    <div class="page">
+      <label
+        for="theme-toggle"
+        class="theme-toggle-label"
+        aria-label="Toggle theme"
+      >
+        <svg
+          class="sun-icon"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+          />
+        </svg>
+        <svg
+          class="moon-icon"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+          />
+        </svg>
+      </label>
+
+      <div class="card">
+        <div class="header">
+          <svg
+            class="icon"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+            />
+          </svg>
+
+          <h2>Add team members</h2>
+
+          <p class="description">
+            You haven't added any team members to your project yet. As the owner
+            of this project, you can manage team member permissions.
+          </p>
+
+          <div class="invite-row">
+            <input type="email" placeholder="Enter an email" class="input" />
+            <button class="btn">Send invite</button>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <p class="subheading">Team members previously added to projects</p>
+
+        <ul class="members">
+          <li class="member">
+            <div class="person">
+              <img
+                src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
+                class="avatar"
+                alt="Lindsay Walton"
+              />
+              <div>
+                <h4>Lindsay Walton</h4>
+                <p>Front-end Developer</p>
+              </div>
+            </div>
+            <button class="invite-link">+ Invite</button>
+          </li>
+
+          <li class="member">
+            <div class="person">
+              <img
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
+                class="avatar"
+                alt="Courtney Henry"
+              />
+              <div>
+                <h4>Courtney Henry</h4>
+                <p>Designer</p>
+              </div>
+            </div>
+            <button class="invite-link">+ Invite</button>
+          </li>
+
+          <li class="member">
+            <div class="person">
+              <img
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
+                class="avatar"
+                alt="Tom Cook"
+              />
+              <div>
+                <h4>Tom Cook</h4>
+                <p>Director of Product</p>
+              </div>
+            </div>
+            <button class="invite-link">+ Invite</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>

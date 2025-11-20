@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#theme-toggle {
+  display: none;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+#theme-toggle:checked ~ body {
+  background: #f8fafc;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  position: relative;
+}
+
+/* Theme toggle button */
+.theme-toggle-label {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.3s;
+  z-index: 10;
+}
+
+.theme-toggle-label:hover {
+  background: rgba(100, 116, 139, 0.1);
+}
+
+.theme-toggle-label svg {
+  width: 24px;
+  height: 24px;
+  color: #94a3b8;
+  transition: color 0.3s;
+}
+
+#theme-toggle:checked ~ .page .theme-toggle-label svg {
+  color: #475569;
+}
+
+.sun-icon {
+  display: block;
+}
+
+.moon-icon {
+  display: none;
+}
+
+#theme-toggle:checked ~ .page .sun-icon {
+  display: none;
+}
+
+#theme-toggle:checked ~ .page .moon-icon {
+  display: block;
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;
+  padding: 3rem 3rem 2rem;
+  border-radius: 12px;
+  transition: background 0.3s, border 0.3s;
+  background: #1e293b;
+  border: 1px solid #334155;
+}
+
+#theme-toggle:checked ~ .page .card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  text-align: center;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto;
+  color: #64748b;
+  transition: color 0.3s;
+}
+
+#theme-toggle:checked ~ .page .icon {
+  color: #94a3b8;
+}
+
+h2 {
+  margin-top: 1rem;
+  font-size: 20px;
+  font-weight: 600;
+  color: #f1f5f9;
+  transition: color 0.3s;
+}
+
+#theme-toggle:checked ~ .page h2 {
+  color: #0f172a;
+}
+
+.description {
+  max-width: 480px;
+  margin: 0.75rem auto 1.5rem;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #94a3b8;
+  transition: color 0.3s;
+}
+
+#theme-toggle:checked ~ .page .description {
+  color: #64748b;
+}
+
+.invite-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.input {
+  width: 280px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s;
+  outline: none;
+  background: #0f172a;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+}
+
+#theme-toggle:checked ~ .page .input {
+  background: white;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+}
+
+.input:focus {
+  border-color: #6366f1;
+}
+
+.input::placeholder {
+  opacity: 0.6;
+}
+
+.btn {
+  padding: 10px 18px;
+  background: #6366f1;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background: #4f46e5;
+}
+
+.divider {
+  margin: 2rem 0;
+  transition: border-color 0.3s;
+  border-top: 1px solid #334155;
+}
+
+#theme-toggle:checked ~ .page .divider {
+  border-top: 1px solid #e2e8f0;
+}
+
+.subheading {
+  font-size: 14px;
+  margin-bottom: 1.5rem;
+  color: #94a3b8;
+  transition: color 0.3s;
+}
+
+#theme-toggle:checked ~ .page .subheading {
+  color: #64748b;
+}
+
+.members {
+  list-style: none;
+}
+
+.member {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  transition: border-color 0.3s;
+  border-bottom: 1px solid #334155;
+}
+
+#theme-toggle:checked ~ .page .member {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.member:last-child {
+  border-bottom: none;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.member h4 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #f1f5f9;
+  transition: color 0.3s;
+}
+
+#theme-toggle:checked ~ .page .member h4 {
+  color: #0f172a;
+}
+
+.member p {
+  font-size: 13px;
+  margin-top: 2px;
+  color: #94a3b8;
+  transition: color 0.3s;
+}
+
+#theme-toggle:checked ~ .page .member p {
+  color: #64748b;
+}
+
+.invite-link {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+  font-weight: 500;
+  color: #818cf8;
+}
+
+#theme-toggle:checked ~ .page .invite-link {
+  color: #6366f1;
+}
+
+.invite-link:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: 2rem 1.5rem 1.5rem;
+  }
+
+  .invite-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .input {
+    width: 100%;
+    max-width: 320px;
+  }
+}
